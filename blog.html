@@ -34,6 +34,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:description" content="Learn about attars, perfume oils, Kannauj fragrance heritage and wholesale perfume business in India.">
 <meta name="twitter:image" content="https://pristineperfume.in/mogra-attar.jpg">
 <link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="./hero-bg.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
@@ -173,7 +176,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     min-height:60vh;
     background:
       linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
-      url('./hero-bg.jpg');
+      url('./hero-bg.webp');
     background-size:cover;
     background-position:center;
     display:flex;
@@ -270,6 +273,77 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero h1{font-size:34px;}
     .article h2{font-size:22px;}
   }
+
+/* ===== BREADCRUMB & AUTHOR META (SEO / E-E-A-T) ===== */
+.site-breadcrumb{
+  max-width:1100px;
+  margin:14px auto 0;
+  padding:0 20px;
+  font-size:13px;
+  color:#666;
+}
+.site-breadcrumb a{color:#0b6cc1;text-decoration:none;}
+.site-breadcrumb a:hover{text-decoration:underline;}
+.author-meta{
+  font-size:14px;
+  color:#555;
+  margin-top:8px;
+}
+
+/* ===== SITEWIDE FOOTER (INTERNAL LINKS & ENTITY NAP) ===== */
+.site-footer{
+  background:#111;
+  color:#ddd;
+  padding:42px 20px 24px;
+  margin-top:48px;
+  font-size:14px;
+}
+.site-footer-inner{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:28px;
+  text-align:left;
+}
+.site-footer h3{
+  font-family:'Cinzel', serif;
+  color:#fff;
+  font-size:16px;
+  margin:0 0 12px;
+}
+.site-footer p{
+  color:#ccc;
+  line-height:1.65;
+  margin:0 0 8px;
+  font-size:14px;
+}
+.site-footer ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.site-footer ul li{
+  margin-bottom:7px;
+}
+.site-footer a{
+  color:#e8dfc8;
+  text-decoration:none;
+}
+.site-footer a:hover{
+  text-decoration:underline;
+  color:#fff;
+}
+.site-footer-bottom{
+  max-width:1100px;
+  margin:28px auto 0;
+  padding-top:16px;
+  border-top:1px solid rgba(255,255,255,0.12);
+  text-align:center;
+  font-size:13px;
+  color:#aaa;
+}
+
 </style>
 </head>
 
@@ -279,7 +353,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="navbar">
   <div class="logo">
-    <a href="./index.html"><img src="logo.png" alt="Pristine Perfume"></a>
+    <a href="./index.html"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Pristine Perfume" width="120" height="36" decoding="async"></picture></a>
   </div>
 
   <div class="pinned-mobile-links">
@@ -314,6 +388,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </p>
 </section>
 
+<nav class="site-breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> / <span>Fragrance Knowledge Hub</span></nav>
 <main class="container">
 
   <div class="article">
@@ -323,8 +398,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       directly from Kannauj.
     </p>
     <p style="font-size:14px;color:#666;margin-top:6px;">
-      Written by a Kannauj-based wholesale perfume supplier working directly
-      with retailers and resellers across India.
+      Written by <strong>Shahbaz Shamim</strong>, Founder of Pristine Perfume (Kannauj) — working directly with attar retailers and resellers across India.
     </p>
   </div>
 
@@ -395,7 +469,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <div class="article">
-    <h2>Attar Wholesale Price List – Complete Guide for Retailers</h2>
+    <h2>How Wholesale Attar Pricing Works for Retailers</h2>
     <p>
       Retailers searching for an <strong>attar wholesale price list</strong> often want
       clear pricing, consistent quality and reliable supply. Kannauj, known as the
@@ -508,8 +582,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </main>
 
-<footer class="footer">
-  © Pristine Perfume – Wholesale Attar & Perfume Supplier
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div>
+      <h3>Pristine Perfume</h3>
+      <p>Wholesale &amp; Retail Attar and Natural Perfume Oil Supplier from Kannauj, Uttar Pradesh.</p>
+      <p><strong>Address:</strong> Bazariya Shekhana, Kannauj, Uttar Pradesh 209725, India</p>
+      <p><strong>Founder:</strong> Shahbaz Shamim</p>
+      <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917985494998">+91 79854 94998</a></p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./shop.html">Shop Kannauj Attars</a></li>
+        <li><a href="./pricelist.html">Wholesale Price List</a></li>
+        <li><a href="./blog.html">Fragrance Knowledge Hub</a></li>
+        <li><a href="./about.html">About Pristine Perfume</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+        <li><a href="./return-policy.html">Return &amp; Refund Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Connect &amp; Directories</h3>
+      <ul>
+        <li><a href="https://wa.me/917985494998" target="_blank" rel="noopener">WhatsApp Direct Enquiry</a></li>
+        <li><a href="https://www.instagram.com/pristineperfume.in/" target="_blank" rel="noopener">Instagram (@pristineperfume.in)</a></li>
+        <li><a href="https://www.justdial.com/Kannauj/Pristine-Perfume-Near-Masjid-Makhdoom-Jahaniya-Chatiganj-Galli/9999P5694-5694-240808205101-L1N9_BZDET" target="_blank" rel="noopener">Justdial Listing</a></li>
+        <li><a href="https://www.exportersindia.com/pristine-perfume/" target="_blank" rel="noopener">ExportersIndia Profile</a></li>
+        <li><a href="https://maps.google.com/?q=Pristine+Perfume+Bazariya+Shekhana+Kannauj" target="_blank" rel="noopener">Find Us on Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer-bottom">
+    © 2026 Pristine Perfume, Kannauj — Wholesale &amp; Retail Attar Supplier. All rights reserved.
+  </div>
 </footer>
 
 <script type="application/ld+json">
@@ -573,6 +680,62 @@ function toggleMobileNav(){
   syncPinnedCartBadge();
   window.addEventListener('storage', syncPinnedCartBadge);
 })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://pristineperfume.in/#organization",
+  "name": "Pristine Perfume",
+  "image": "https://pristineperfume.in/authentic-kannauj-attar-collection.webp",
+  "logo": "https://pristineperfume.in/logo.webp",
+  "url": "https://pristineperfume.in/",
+  "telephone": "+91-7985494998",
+  "priceRange": "₹₹",
+  "founder": {
+    "@type": "Person",
+    "name": "Shahbaz Shamim"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bazariya Shekhana",
+    "addressLocality": "Kannauj",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "209725",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://www.instagram.com/pristineperfume.in/",
+    "https://www.justdial.com/Kannauj/Pristine-Perfume-Near-Masjid-Makhdoom-Jahaniya-Chatiganj-Galli/9999P5694-5694-240808205101-L1N9_BZDET",
+    "https://www.exportersindia.com/pristine-perfume/",
+    "https://wa.me/917985494998"
+  ],
+  "description": "Pristine Perfume is a wholesale and retail attar and natural perfume oil supplier based in Kannauj, Uttar Pradesh, offering alcohol-free fragrances including Mitti, Rose, Sandal, Oud, and Mogra attars crafted using traditional deg-bhapka distillation."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://pristineperfume.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://pristineperfume.in/blog.html"
+    }
+  ]
+}
 </script>
 </body>
 </html>

@@ -10,20 +10,22 @@
       "250ml": 3125,
       "500ml": 6250,
       "1kg": 12500
-    }
+    },
+    "webp": "mitti-attar.webp"
   },
   {
     "id": "rose-gulab-attar",
     "name": "Rose (Gulab) Attar",
     "img": "rose-gulab-attar.jpg",
-    "desc": "Pure, floral rose attar distilled from fresh petals \u2014 timeless, romantic and long-lasting.",
+    "desc": "Pure, floral rose attar distilled from fresh petals — timeless, romantic and long-lasting.",
     "prices": {
       "50ml": 260,
       "100ml": 485,
       "250ml": 1125,
       "500ml": 2250,
       "1kg": 4500
-    }
+    },
+    "webp": "rose-gulab-attar.webp"
   },
   {
     "id": "sandal-chandan-attar",
@@ -36,20 +38,22 @@
       "250ml": 2250,
       "500ml": 4500,
       "1kg": 9000
-    }
+    },
+    "webp": "sandal-chandan-attar.webp"
   },
   {
     "id": "oud-attar",
     "name": "Oud Attar",
     "img": "oud-attar.jpg",
-    "desc": "Rich, deep agarwood attar with bold, long-lasting projection \u2014 a favorite among connoisseurs.",
+    "desc": "Rich, deep agarwood attar with bold, long-lasting projection — a favorite among connoisseurs.",
     "prices": {
       "50ml": 560,
       "100ml": 1085,
       "250ml": 2625,
       "500ml": 5250,
       "1kg": 10500
-    }
+    },
+    "webp": "oud-attar.webp"
   },
   {
     "id": "mogra-attar",
@@ -62,6 +66,7 @@
       "250ml": 780,
       "500ml": 1500,
       "1kg": 3000
-    }
+    },
+    "webp": "mogra-attar.webp"
   }
 ]

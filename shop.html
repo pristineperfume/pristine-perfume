@@ -33,6 +33,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:description" content="Buy authentic Kannauj attars online — Mitti Attar, Rose, Sandal, Oud and Mogra. Natural, alcohol-free perfume oils.">
 <meta name="twitter:image" content="https://pristineperfume.in/oud-attar.jpg">
 <link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="./hero-bg.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
@@ -166,7 +169,7 @@ body{
 /* ===== HERO ===== */
 .hero-shop{
   min-height:40vh;
-  background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)), url('./hero-bg.jpg');
+  background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)), url('./hero-bg.webp');
   background-size:cover; background-position:center;
   display:flex; flex-direction:column; justify-content:center;
   padding:40px 20px; text-align:center; color:#fff;
@@ -178,6 +181,7 @@ body{
 .shop-container{max-width:1200px; margin:auto; padding:50px 20px;}
 .product-grid{
   display:grid;
+  min-height:460px;
   grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
   gap:28px;
 }
@@ -315,6 +319,77 @@ body{
 }
 
 .footer{text-align:center; padding:20px; font-size:14px; color:#777;}
+
+/* ===== BREADCRUMB & AUTHOR META (SEO / E-E-A-T) ===== */
+.site-breadcrumb{
+  max-width:1100px;
+  margin:14px auto 0;
+  padding:0 20px;
+  font-size:13px;
+  color:#666;
+}
+.site-breadcrumb a{color:#0b6cc1;text-decoration:none;}
+.site-breadcrumb a:hover{text-decoration:underline;}
+.author-meta{
+  font-size:14px;
+  color:#555;
+  margin-top:8px;
+}
+
+/* ===== SITEWIDE FOOTER (INTERNAL LINKS & ENTITY NAP) ===== */
+.site-footer{
+  background:#111;
+  color:#ddd;
+  padding:42px 20px 24px;
+  margin-top:48px;
+  font-size:14px;
+}
+.site-footer-inner{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:28px;
+  text-align:left;
+}
+.site-footer h3{
+  font-family:'Cinzel', serif;
+  color:#fff;
+  font-size:16px;
+  margin:0 0 12px;
+}
+.site-footer p{
+  color:#ccc;
+  line-height:1.65;
+  margin:0 0 8px;
+  font-size:14px;
+}
+.site-footer ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.site-footer ul li{
+  margin-bottom:7px;
+}
+.site-footer a{
+  color:#e8dfc8;
+  text-decoration:none;
+}
+.site-footer a:hover{
+  text-decoration:underline;
+  color:#fff;
+}
+.site-footer-bottom{
+  max-width:1100px;
+  margin:28px auto 0;
+  padding-top:16px;
+  border-top:1px solid rgba(255,255,255,0.12);
+  text-align:center;
+  font-size:13px;
+  color:#aaa;
+}
+
 </style>
 </head>
 <body>
@@ -324,7 +399,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- NAVBAR -->
 <div class="navbar">
   <div class="logo">
-    <a href="./index.html"><img src="logo.png" alt="Pristine Perfume"></a>
+    <a href="./index.html"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Pristine Perfume" width="120" height="36" decoding="async"></picture></a>
   </div>
 
   <div class="pinned-mobile-links">
@@ -354,15 +429,91 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   </div>
 </div>
-</div>
 
 <section class="hero-shop">
   <h1>Shop Authentic Kannauj Attars</h1>
   <p>Natural, alcohol-free perfume oils crafted using traditional deg-bhapka distillation. Order online and pay securely via UPI.</p>
 </section>
 
+<nav class="site-breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> / <span>Shop Attars</span></nav>
 <div class="shop-container">
-  <div class="product-grid" id="productGrid"></div>
+  <div class="product-grid" id="productGrid">
+    <div class="product-card" data-id="mitti-attar">
+      <picture><source srcset="mitti-attar.webp" type="image/webp"><img src="mitti-attar.jpg" alt="Mitti Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <div class="product-info">
+        <h3>Mitti Attar</h3>
+        <p class="desc">The iconic scent of rain-soaked earth, Kannauj's signature fragrance distilled from baked clay.</p>
+        <div class="variant-row">
+          <select class="size-select" aria-label="Select size for Mitti Attar" onchange="updatePrice('mitti-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
+          <span class="price-tag" id="price-mitti-attar">₹660</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn-cart" onclick="addToCart('mitti-attar')">Add to Cart</button>
+          <button class="btn-buy" onclick="buyNow('mitti-attar')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card" data-id="rose-gulab-attar">
+      <picture><source srcset="rose-gulab-attar.webp" type="image/webp"><img src="rose-gulab-attar.jpg" alt="Rose (Gulab) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <div class="product-info">
+        <h3>Rose (Gulab) Attar</h3>
+        <p class="desc">Pure, floral rose attar distilled from fresh petals — timeless, romantic and long-lasting.</p>
+        <div class="variant-row">
+          <select class="size-select" aria-label="Select size for Rose (Gulab) Attar" onchange="updatePrice('rose-gulab-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
+          <span class="price-tag" id="price-rose-gulab-attar">₹260</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn-cart" onclick="addToCart('rose-gulab-attar')">Add to Cart</button>
+          <button class="btn-buy" onclick="buyNow('rose-gulab-attar')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card" data-id="sandal-chandan-attar">
+      <picture><source srcset="sandal-chandan-attar.webp" type="image/webp"><img src="sandal-chandan-attar.jpg" alt="Sandal (Chandan) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <div class="product-info">
+        <h3>Sandal (Chandan) Attar</h3>
+        <p class="desc">Warm, woody sandalwood attar known for its calming, grounding aroma and daily-wear versatility.</p>
+        <div class="variant-row">
+          <select class="size-select" aria-label="Select size for Sandal (Chandan) Attar" onchange="updatePrice('sandal-chandan-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
+          <span class="price-tag" id="price-sandal-chandan-attar">₹485</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn-cart" onclick="addToCart('sandal-chandan-attar')">Add to Cart</button>
+          <button class="btn-buy" onclick="buyNow('sandal-chandan-attar')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card" data-id="oud-attar">
+      <picture><source srcset="oud-attar.webp" type="image/webp"><img src="oud-attar.jpg" alt="Oud Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <div class="product-info">
+        <h3>Oud Attar</h3>
+        <p class="desc">Rich, deep agarwood attar with bold, long-lasting projection — a favorite among connoisseurs.</p>
+        <div class="variant-row">
+          <select class="size-select" aria-label="Select size for Oud Attar" onchange="updatePrice('oud-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
+          <span class="price-tag" id="price-oud-attar">₹560</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn-cart" onclick="addToCart('oud-attar')">Add to Cart</button>
+          <button class="btn-buy" onclick="buyNow('oud-attar')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card" data-id="mogra-attar">
+      <picture><source srcset="mogra-attar.webp" type="image/webp"><img src="mogra-attar.jpg" alt="Mogra Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <div class="product-info">
+        <h3>Mogra Attar</h3>
+        <p class="desc">Sweet, heady jasmine-mogra attar capturing the essence of Indian summer blooms.</p>
+        <div class="variant-row">
+          <select class="size-select" aria-label="Select size for Mogra Attar" onchange="updatePrice('mogra-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
+          <span class="price-tag" id="price-mogra-attar">₹185</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn-cart" onclick="addToCart('mogra-attar')">Add to Cart</button>
+          <button class="btn-buy" onclick="buyNow('mogra-attar')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- CART DRAWER -->
@@ -387,11 +538,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <button class="fallback-notify-btn" onclick="sendSavedOrderOnWhatsapp()">Notify Us on WhatsApp</button>
 </div>
 
-<a href="https://wa.me/917985494998" class="whatsapp-float" target="_blank">
-  <img src="whatsapp-icon.png" alt="WhatsApp">
+<a href="https://wa.me/917985494998" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <picture><source srcset="whatsapp-icon.webp" type="image/webp"><img src="whatsapp-icon.png" alt="WhatsApp" width="38" height="38" loading="lazy" decoding="async"></picture>
 </a>
 
-<footer class="footer">Pristine Perfume — Wholesale &amp; Retail Attar Supplier, Kannauj</footer>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div>
+      <h3>Pristine Perfume</h3>
+      <p>Wholesale &amp; Retail Attar and Natural Perfume Oil Supplier from Kannauj, Uttar Pradesh.</p>
+      <p><strong>Address:</strong> Bazariya Shekhana, Kannauj, Uttar Pradesh 209725, India</p>
+      <p><strong>Founder:</strong> Shahbaz Shamim</p>
+      <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917985494998">+91 79854 94998</a></p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./shop.html">Shop Kannauj Attars</a></li>
+        <li><a href="./pricelist.html">Wholesale Price List</a></li>
+        <li><a href="./blog.html">Fragrance Knowledge Hub</a></li>
+        <li><a href="./about.html">About Pristine Perfume</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+        <li><a href="./return-policy.html">Return &amp; Refund Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Connect &amp; Directories</h3>
+      <ul>
+        <li><a href="https://wa.me/917985494998" target="_blank" rel="noopener">WhatsApp Direct Enquiry</a></li>
+        <li><a href="https://www.instagram.com/pristineperfume.in/" target="_blank" rel="noopener">Instagram (@pristineperfume.in)</a></li>
+        <li><a href="https://www.justdial.com/Kannauj/Pristine-Perfume-Near-Masjid-Makhdoom-Jahaniya-Chatiganj-Galli/9999P5694-5694-240808205101-L1N9_BZDET" target="_blank" rel="noopener">Justdial Listing</a></li>
+        <li><a href="https://www.exportersindia.com/pristine-perfume/" target="_blank" rel="noopener">ExportersIndia Profile</a></li>
+        <li><a href="https://maps.google.com/?q=Pristine+Perfume+Bazariya+Shekhana+Kannauj" target="_blank" rel="noopener">Find Us on Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer-bottom">
+    © 2026 Pristine Perfume, Kannauj — Wholesale &amp; Retail Attar Supplier. All rights reserved.
+  </div>
+</footer>
 
 <script>
 const UPI_ID = "pristineperfume@upi";
@@ -404,7 +590,6 @@ fetch('products.json')
   .then(data => {
     PRODUCTS = data;
     renderProducts();
-    renderSchema();
     updateCartUI();
   });
 
@@ -416,7 +601,7 @@ function renderProducts(){
     const firstPrice = p.prices[sizes[0]];
     return `
     <div class="product-card" data-id="${p.id}">
-      <img src="${p.img}" alt="${p.name} - Kannauj Attar" loading="lazy">
+      <picture><source srcset="${p.webp || p.img}" type="image/webp"><img src="${p.img}" alt="${p.name} - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
         <h3>${p.name}</h3>
         <p class="desc">${p.desc}</p>
@@ -627,11 +812,21 @@ function renderSchema(){
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": "https://pristineperfume.in/#organization",
   "name": "Pristine Perfume",
-  "image": "https://pristineperfume.in/logo.png",
+  "image": "https://pristineperfume.in/authentic-kannauj-attar-collection.webp",
+  "logo": "https://pristineperfume.in/logo.webp",
   "url": "https://pristineperfume.in/",
   "telephone": "+91-7985494998",
   "priceRange": "₹₹",
+  "founder": {
+    "@type": "Person",
+    "name": "Shahbaz Shamim"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Bazariya Shekhana",
@@ -641,9 +836,12 @@ function renderSchema(){
     "addressCountry": "IN"
   },
   "sameAs": [
+    "https://www.instagram.com/pristineperfume.in/",
+    "https://www.justdial.com/Kannauj/Pristine-Perfume-Near-Masjid-Makhdoom-Jahaniya-Chatiganj-Galli/9999P5694-5694-240808205101-L1N9_BZDET",
+    "https://www.exportersindia.com/pristine-perfume/",
     "https://wa.me/917985494998"
   ],
-  "description": "Pristine Perfume is a wholesale and retail attar and perfume oil supplier based in Kannauj, Uttar Pradesh, offering natural, alcohol-free fragrances including Mitti, Rose, Sandal, Oud, and Mogra attars, sourced using traditional deg-bhapka distillation."
+  "description": "Pristine Perfume is a wholesale and retail attar and natural perfume oil supplier based in Kannauj, Uttar Pradesh, offering alcohol-free fragrances including Mitti, Rose, Sandal, Oud, and Mogra attars crafted using traditional deg-bhapka distillation."
 }
 </script>
 
@@ -667,6 +865,295 @@ function toggleMobileNav(){
   syncPinnedCartBadge();
   window.addEventListener('storage', syncPinnedCartBadge);
 })();
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Mitti Attar",
+    "image": "https://pristineperfume.in/mitti-attar.webp",
+    "description": "The iconic scent of rain-soaked earth, Kannauj's signature fragrance distilled from baked clay.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Pristine Perfume"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Mitti Attar - 50ml",
+        "price": 660,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mitti Attar - 100ml",
+        "price": 1285,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mitti Attar - 250ml",
+        "price": 3125,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mitti Attar - 500ml",
+        "price": 6250,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mitti Attar - 1kg",
+        "price": 12500,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Rose (Gulab) Attar",
+    "image": "https://pristineperfume.in/rose-gulab-attar.webp",
+    "description": "Pure, floral rose attar distilled from fresh petals — timeless, romantic and long-lasting.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Pristine Perfume"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Rose (Gulab) Attar - 50ml",
+        "price": 260,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Rose (Gulab) Attar - 100ml",
+        "price": 485,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Rose (Gulab) Attar - 250ml",
+        "price": 1125,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Rose (Gulab) Attar - 500ml",
+        "price": 2250,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Rose (Gulab) Attar - 1kg",
+        "price": 4500,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Sandal (Chandan) Attar",
+    "image": "https://pristineperfume.in/sandal-chandan-attar.webp",
+    "description": "Warm, woody sandalwood attar known for its calming, grounding aroma and daily-wear versatility.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Pristine Perfume"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Sandal (Chandan) Attar - 50ml",
+        "price": 485,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Sandal (Chandan) Attar - 100ml",
+        "price": 935,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Sandal (Chandan) Attar - 250ml",
+        "price": 2250,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Sandal (Chandan) Attar - 500ml",
+        "price": 4500,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Sandal (Chandan) Attar - 1kg",
+        "price": 9000,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Oud Attar",
+    "image": "https://pristineperfume.in/oud-attar.webp",
+    "description": "Rich, deep agarwood attar with bold, long-lasting projection — a favorite among connoisseurs.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Pristine Perfume"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Oud Attar - 50ml",
+        "price": 560,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Oud Attar - 100ml",
+        "price": 1085,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Oud Attar - 250ml",
+        "price": 2625,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Oud Attar - 500ml",
+        "price": 5250,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Oud Attar - 1kg",
+        "price": 10500,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Mogra Attar",
+    "image": "https://pristineperfume.in/mogra-attar.webp",
+    "description": "Sweet, heady jasmine-mogra attar capturing the essence of Indian summer blooms.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Pristine Perfume"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Mogra Attar - 50ml",
+        "price": 185,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mogra Attar - 100ml",
+        "price": 335,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mogra Attar - 250ml",
+        "price": 780,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mogra Attar - 500ml",
+        "price": 1500,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mogra Attar - 1kg",
+        "price": 3000,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pristineperfume.in/shop.html"
+      }
+    ]
+  }
+]
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://pristineperfume.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shop Attars",
+      "item": "https://pristineperfume.in/shop.html"
+    }
+  ]
+}
 </script>
 </body>
 </html>
