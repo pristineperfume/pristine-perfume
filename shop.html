@@ -60,11 +60,11 @@ body{
   transform:translateY(-50%); height:18px; width:1px;
   background:rgba(0,0,0,.35);
 }
-.cart-icon-wrap{ position:relative; padding:6px 14px; cursor:pointer; }
+.cart-icon-wrap{ position:relative; padding:6px 14px; cursor:pointer; background:none; border:none; display:inline-flex; align-items:center; font:inherit; color:inherit; }
 .cart-icon-wrap svg{ width:24px; height:24px; }
 .cart-count{
   position:absolute; top:0; right:2px;
-  background:#128C7E; color:#fff;
+  background:#0F766E; color:#fff;
   font-size:11px; font-weight:700;
   border-radius:50%; width:18px; height:18px;
   display:flex; align-items:center; justify-content:center;
@@ -103,7 +103,7 @@ body{
     position:absolute;
     top:-2px;
     right:-2px;
-    background:#128C7E;
+    background:#0F766E;
     color:#fff;
     font-size:10px;
     font-weight:700;
@@ -193,7 +193,7 @@ body{
   background:#f3f1ec;
 }
 .product-info{padding:18px 18px 22px; display:flex; flex-direction:column; flex:1;}
-.product-info h3{
+.product-info h2{
   font-family:'Cinzel', serif; font-size:19px; margin:0 0 8px; color:#111;
 }
 .product-info p.desc{
@@ -221,7 +221,7 @@ body{
   transition:transform .2s ease, opacity .2s ease;
 }
 .btn-cart{background:#111; color:#fff;}
-.btn-buy{background:#128C7E; color:#fff;}
+.btn-buy{background:#0F766E; color:#fff;}
 .btn-cart:active, .btn-buy:active{transform:scale(.96); opacity:.9;}
 
 /* ===== CART DRAWER ===== */
@@ -261,7 +261,7 @@ body{
 }
 .checkout-btn{
   display:block; width:100%; text-align:center;
-  background:#128C7E; color:#fff; padding:14px; border-radius:30px;
+  background:#0F766E; color:#fff; padding:14px; border-radius:30px;
   text-decoration:none; font-weight:700; font-size:15px; border:none; cursor:pointer;
 }
 .checkout-btn:active{transform:scale(.98);}
@@ -294,7 +294,7 @@ body{
 }
 .fallback-close:hover{ color:#333; }
 .fallback-notify-btn{
-  background:#128C7E; color:#fff; border:none;
+  background:#0F766E; color:#fff; border:none;
   padding:10px 18px; border-radius:20px; font-weight:600;
   font-size:14px; cursor:pointer; width:100%;
 }
@@ -303,7 +303,7 @@ body{
 /* ===== FLOATING WHATSAPP ===== */
 .whatsapp-float{
   position:fixed; right:16px; bottom:16px; width:56px; height:56px;
-  background:#128C7E; border-radius:50%;
+  background:#0F766E; border-radius:50%;
   display:flex; align-items:center; justify-content:center;
   z-index:2000; box-shadow:0 8px 20px rgba(0,0,0,.25);
 }
@@ -346,7 +346,7 @@ body{
   gap:28px;
   text-align:left;
 }
-.site-footer h3{
+.site-footer .footer-heading{
   font-family:'Cinzel', serif;
   color:#fff;
   font-size:16px;
@@ -565,6 +565,8 @@ body{
   .heritage-points{grid-template-columns:1fr;}
 }
 
+
+main p a, main li a, .direct-contact a, .article-content a, .article p a{text-decoration:underline;text-underline-offset:3px;}
 </style>
 </head>
 <body>
@@ -580,10 +582,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="pinned-mobile-links">
     <a href="./pricelist.html">Price List</a>
     <a href="./blog.html">Blog</a>
-    <a class="cart-icon-wrap pinned-cart" onclick="openCart()" aria-label="Cart">
+    <button type="button" class="cart-icon-wrap pinned-cart" onclick="openCart()" aria-label="Open Cart">
       <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8"><path d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-1.6 6h13.2M9 21a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span class="cart-count" id="cartCountPinned">0</span>
-    </a>
+    </button>
   </div>
 
   <button class="nav-toggle" onclick="toggleMobileNav()" aria-label="Toggle menu">
@@ -598,10 +600,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="./blog.html">Blog</a>
     <a href="./contact.html">Contact</a>
     <a href="./return-policy.html">Returns</a>
-    <a class="cart-icon-wrap" onclick="openCart()" aria-label="Cart">
+    <button type="button" class="cart-icon-wrap" onclick="openCart()" aria-label="Open Cart">
       <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8"><path d="M3 3h2l.4 2M7 13h10l3-8H5.4M7 13L5.4 5M7 13l-1.6 6h13.2M9 21a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span class="cart-count" id="cartCount">0</span>
-    </a>
+    </button>
   </div>
 </div>
 
@@ -617,7 +619,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="product-card" data-id="mitti-attar">
       <picture><source srcset="mitti-attar.webp" type="image/webp"><img src="mitti-attar.jpg" alt="Mitti Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>Mitti Attar</h3>
+        <h2>Mitti Attar</h2>
         <p class="desc">The iconic scent of rain-soaked earth, Kannauj's signature fragrance distilled from baked clay.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Mitti Attar" onchange="updatePrice('mitti-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -632,7 +634,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="product-card" data-id="rose-gulab-attar">
       <picture><source srcset="rose-gulab-attar.webp" type="image/webp"><img src="rose-gulab-attar.jpg" alt="Rose (Gulab) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>Rose (Gulab) Attar</h3>
+        <h2>Rose (Gulab) Attar</h2>
         <p class="desc">Pure, floral rose attar distilled from fresh petals — timeless, romantic and long-lasting.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Rose (Gulab) Attar" onchange="updatePrice('rose-gulab-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -647,7 +649,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="product-card" data-id="sandal-chandan-attar">
       <picture><source srcset="sandal-chandan-attar.webp" type="image/webp"><img src="sandal-chandan-attar.jpg" alt="Sandal (Chandan) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>Sandal (Chandan) Attar</h3>
+        <h2>Sandal (Chandan) Attar</h2>
         <p class="desc">Warm, woody sandalwood attar known for its calming, grounding aroma and daily-wear versatility.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Sandal (Chandan) Attar" onchange="updatePrice('sandal-chandan-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -662,7 +664,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="product-card" data-id="oud-attar">
       <picture><source srcset="oud-attar.webp" type="image/webp"><img src="oud-attar.jpg" alt="Oud Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>Oud Attar</h3>
+        <h2>Oud Attar</h2>
         <p class="desc">Rich, deep agarwood attar with bold, long-lasting projection — a favorite among connoisseurs.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Oud Attar" onchange="updatePrice('oud-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -677,7 +679,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="product-card" data-id="mogra-attar">
       <picture><source srcset="mogra-attar.webp" type="image/webp"><img src="mogra-attar.jpg" alt="Mogra Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>Mogra Attar</h3>
+        <h2>Mogra Attar</h2>
         <p class="desc">Sweet, heady jasmine-mogra attar capturing the essence of Indian summer blooms.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Mogra Attar" onchange="updatePrice('mogra-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -723,14 +725,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer class="site-footer">
   <div class="site-footer-inner">
     <div>
-      <h3>Pristine Perfume</h3>
+      <p class="footer-heading">Pristine Perfume</p>
       <p>Wholesale &amp; Retail Attar and Natural Perfume Oil Supplier from Kannauj, Uttar Pradesh.</p>
       <p><strong>Address:</strong> Bazariya Shekhana, Kannauj, Uttar Pradesh 209725, India</p>
       <p><strong>Founder:</strong> Shahbaz Shamim</p>
       <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917985494998">+91 79854 94998</a></p>
     </div>
     <div>
-      <h3>Quick Links</h3>
+      <p class="footer-heading">Quick Links</p>
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./shop.html">Shop Kannauj Attars</a></li>
@@ -742,7 +744,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
     </div>
     <div>
-      <h3>Connect &amp; Directories</h3>
+      <p class="footer-heading">Connect &amp; Directories</p>
       <ul>
         <li><a href="https://wa.me/917985494998" target="_blank" rel="noopener">WhatsApp Direct Enquiry</a></li>
         <li><a href="https://www.instagram.com/pristineperfume.in/" target="_blank" rel="noopener">Instagram (@pristineperfume.in)</a></li>
@@ -781,10 +783,10 @@ function renderProducts(){
     <div class="product-card" data-id="${p.id}">
       <picture><source srcset="${p.webp || p.img}" type="image/webp"><img src="${p.img}" alt="${p.name} - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
       <div class="product-info">
-        <h3>${p.name}</h3>
+        <h2>${p.name}</h2>
         <p class="desc">${p.desc}</p>
         <div class="variant-row">
-          <select class="size-select" onchange="updatePrice('${p.id}')">${options}</select>
+          <select class="size-select" aria-label="Select size for ${p.name}" onchange="updatePrice('${p.id}')">${options}</select>
           <span class="price-tag" id="price-${p.id}">₹${firstPrice}</span>
         </div>
         <div class="btn-row">
