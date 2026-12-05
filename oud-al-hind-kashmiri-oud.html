@@ -232,6 +232,187 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   color:#aaa;
 }
 
+
+/* ===== LUXURY HERITAGE VIDEO & GALLERY SECTIONS ===== */
+.heritage-section{
+  background:#111;
+  color:#f5f2eb;
+  padding:64px 20px;
+}
+.heritage-inner{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  gap:36px;
+  align-items:center;
+}
+.heritage-video-wrap{
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 16px 40px rgba(0,0,0,0.45);
+  border:1px solid rgba(212,175,55,0.28);
+  background:#000;
+}
+.heritage-video-wrap video{
+  width:100%;
+  height:380px;
+  object-fit:cover;
+  display:block;
+}
+.heritage-eyebrow{
+  display:inline-block;
+  font-size:12px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#e0c378;
+  margin-bottom:10px;
+}
+.heritage-text h2{
+  font-family:'Cinzel', serif;
+  font-size:30px;
+  margin:0 0 14px;
+  color:#fff;
+  text-align:left;
+}
+.heritage-text p{
+  color:#d6d2c8;
+  font-size:16px;
+  line-height:1.75;
+  margin:0 0 14px;
+}
+.heritage-points{
+  list-style:none;
+  padding:0;
+  margin:14px 0 24px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.heritage-points li{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(212,175,55,0.22);
+  padding:10px 12px;
+  border-radius:8px;
+  font-size:14px;
+  color:#f2e7c9;
+}
+
+.luxury-gallery{
+  background:#f8f6f2;
+  padding:64px 20px;
+  text-align:center;
+}
+.luxury-gallery h2{
+  font-family:'Cinzel', serif;
+  font-size:28px;
+  margin:0 0 10px;
+  color:#111;
+}
+.luxury-gallery .sub{
+  max-width:680px;
+  margin:0 auto 34px;
+  color:#444;
+  font-size:16px;
+  line-height:1.6;
+}
+.gallery-grid{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:22px;
+}
+.gallery-card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 20px rgba(0,0,0,0.07);
+  text-align:left;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.gallery-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 28px rgba(0,0,0,0.12);
+}
+.gallery-card img,
+.gallery-card video{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  display:block;
+  background:#111;
+}
+.gallery-card .cap{
+  padding:16px;
+}
+.gallery-card .cap h3{
+  font-family:'Cinzel', serif;
+  font-size:16px;
+  margin:0 0 6px;
+  color:#111;
+}
+.gallery-card .cap p{
+  font-size:13.5px;
+  color:#555;
+  margin:0;
+  line-height:1.5;
+}
+
+.article-media-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:18px;
+  margin:24px 0 28px;
+}
+.article-media-card{
+  margin:0;
+  background:#f8f6f2;
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid #e7e2d8;
+}
+.article-media-card img,
+.article-media-card video{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  display:block;
+}
+.article-media-card figcaption{
+  padding:10px 14px;
+  font-size:13px;
+  color:#555;
+  text-align:center;
+}
+
+.store-photo-card{
+  margin-top:26px;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid #e6e1d6;
+  background:#fff;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+.store-photo-card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  display:block;
+}
+.store-photo-card .store-cap{
+  padding:12px 16px;
+  font-size:14px;
+  color:#444;
+  text-align:center;
+}
+
+@media(max-width:768px){
+  .heritage-inner{grid-template-columns:1fr;}
+  .heritage-video-wrap video{height:300px;}
+  .heritage-points{grid-template-columns:1fr;}
+}
+
 </style>
 </head>
 
@@ -279,6 +460,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <div class="article-content">
     <p>In the world of natural fragrances, few scents command the respect and admiration of Oud. Often referred to as "liquid gold," Oud is derived from the resinous heartwood of the agarwood tree. When this precious material meets the traditional distillation techniques of Kannauj, it produces attars of unparalleled depth and complexity.</p>
+
+    <div class="article-media-grid">
+      <figure class="article-media-card">
+        <picture><source srcset="./oud-attar.webp" type="image/webp"><img src="./oud-attar.jpg" alt="Pristine Perfume Oud Pure 500ml Wholesale Canister" width="600" height="600" loading="lazy" decoding="async"></picture>
+        <figcaption>Pristine Perfume Oud Pure — Traditional Kannauj Distillation</figcaption>
+      </figure>
+      <figure class="article-media-card">
+        <picture><source srcset="./bakhoor-oud-chips.webp" type="image/webp"><img src="./bakhoor-oud-chips.jpg" alt="Authentic Resinous Agarwood Oud Chips" width="600" height="600" loading="lazy" decoding="async"></picture>
+        <figcaption>Natural Resinous Agarwood Chips Used for Oud &amp; Bakhoor</figcaption>
+      </figure>
+    </div>
 
     <p>For retailers and fragrance connoisseurs sourcing from Kannauj, two distinct profiles stand out: <strong>Oud Al Hind</strong> and <strong>Kashmiri Oud</strong>. Here is a deep dive into these majestic scent profiles.</p>
 
