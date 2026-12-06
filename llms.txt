@@ -2,24 +2,34 @@
 
 > Pristine Perfume is a wholesale and retail attar and natural perfume oil supplier founded by Shahbaz Shamim in Kannauj, Uttar Pradesh, India — the traditional perfume capital of India. We specialize in authentic, alcohol-free attars distilled using the centuries-old deg-bhapka method, supplying retailers, resellers, and individual customers across India.
 
-Pristine Perfume offers natural, oil-based attars including Mitti, Rose (Gulab), Sandal (Chandan), Oud, Mogra, and traditional blends like Mukhallat Badar, plus French, Arabian, Ajmal-inspired, and Indian traditional bulk oils. All products are alcohol-free and available in both retail sizes (50ml–1kg via UPI online) and wholesale bulk quantities (100g–1kg+).
-
-## Pages
+## Core Pages
 
 - [Home](https://pristineperfume.in/): Overview of Pristine Perfume's wholesale and retail attar business from Kannauj.
 - [Shop](https://pristineperfume.in/shop.html): Buy authentic Kannauj attars online (Mitti, Rose, Sandal, Oud, Mogra) with UPI checkout.
 - [Wholesale Price List](https://pristineperfume.in/pricelist.html): Searchable bulk attar and perfume oil pricing across 740+ fragrances for retailers across India.
 - [About](https://pristineperfume.in/about.html): Story, founder background, sourcing, deg-bhapka distillation, and wholesale/retail model.
-- [Blog](https://pristineperfume.in/blog.html): Fragrance knowledge hub covering attar-making, Kannauj heritage, and the wholesale perfume business.
+- [Blog](https://pristineperfume.in/blog.html): Fragrance knowledge hub covering attar-making, Kannauj heritage, bakhoor, and the wholesale perfume business.
 - [Contact](https://pristineperfume.in/contact.html): Kannauj store address, phone, and WhatsApp enquiry for wholesale and retail orders.
 - [Return Policy](https://pristineperfume.in/return-policy.html): 15-day replacement policy for damaged or incorrect attar and perfume oil orders.
 
-## Blog Articles
+## Signature Kannauj Attar Pages
 
-- [Why Kannauj is the Perfume Capital of India](https://pristineperfume.in/kannauj-perfume-capital.html): 400-year history of Kannauj attars, Deg-Bhapka distillation, and Mitti Attar.
-- [Oud Al Hind & Kashmiri Oud Explained](https://pristineperfume.in/oud-al-hind-kashmiri-oud.html): Deep dive into two premium Kannauj oud attar profiles.
-- [Mukhallat Badar Attar Blend](https://pristineperfume.in/mukhallat-badar-attar-blend.html): How Kannauj perfumers layer natural ingredients into complex mukhallat blends.
-- [Natural vs. Synthetic Scents](https://pristineperfume.in/natural-vs-synthetic-scents.html): Comparison guide for retailers choosing between natural attars and synthetic perfumes.
+- [Mitti Attar (Kannauj)](https://pristineperfume.in/mitti-attar.html): Original rain-soaked baked clay attar (50ml to 1kg).
+- [Pure Rose (Gulab) Attar](https://pristineperfume.in/rose-attar.html): Alcohol-free floral rose attar distilled from fresh petals.
+- [Pure Sandalwood (Chandan) Attar](https://pristineperfume.in/sandalwood-attar.html): Creamy woody sandalwood oil and natural attar base.
+- [Pure Oud Attar (Agarwood)](https://pristineperfume.in/oud-attar.html): Bold, resinous agarwood attar oil in retail & bulk sizes.
+- [Pure Ruh Khus (Kannauj Vetiver)](https://pristineperfume.in/ruh-khus-attar.html): Natural emerald-green cooling vetiver attar distilled in copper degs.
+- [Shamama Attar (Kannauj)](https://pristineperfume.in/shamama-attar.html): Royal 40-herb, saffron & spice winter attar blend.
+
+## Topical Authority Guides
+
+- [Why Kannauj is the Perfume Capital of India](https://pristineperfume.in/kannauj-perfume-capital.html)
+- [How Kannauj Deg-Bhapka Hydro-Distillation Works](https://pristineperfume.in/deg-bhapka-distillation-process.html)
+- [What is Bakhoor & Original Agarwood (Oud Chips)?](https://pristineperfume.in/bakhoor-and-oud-chips-guide.html)
+- [Shamama Attar Kannauj: 40-Herb Winter Fragrance Explained](https://pristineperfume.in/shamama-attar-kannauj-guide.html)
+- [Oud Al Hind & Kashmiri Oud Explained](https://pristineperfume.in/oud-al-hind-kashmiri-oud.html)
+- [Mukhallat Badar Attar Blend](https://pristineperfume.in/mukhallat-badar-attar-blend.html)
+- [Natural vs. Synthetic Scents](https://pristineperfume.in/natural-vs-synthetic-scents.html)
 
 ## Contact & Entity Details
 
@@ -27,3 +37,4 @@ Pristine Perfume offers natural, oil-based attars including Mitti, Rose (Gulab),
 - Address: Bazariya Shekhana, Kannauj, Uttar Pradesh 209725, India
 - Phone / WhatsApp: +91 79854 94998
 - Instagram: https://www.instagram.com/pristineperfume.in/
+- Facebook: https://www.facebook.com/pristineperfume.in
