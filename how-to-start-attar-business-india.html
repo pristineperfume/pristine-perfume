@@ -128,6 +128,8 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
 .jump-pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 6px;}
 .jump-pills a{padding:7px 16px;background:#f8f6f2;border:1px solid #d8d0c0;border-radius:20px;font-size:13.5px;font-weight:600;color:#111;text-decoration:none;}
 .jump-pills a:hover{background:#111;color:#fff;}
+html{scroll-behavior:smooth;}
+.content-card{scroll-margin-top:84px;}
 
 </style>
 </head>
@@ -181,9 +183,9 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
         <button type="button" class="plan-tab-btn" id="tabRollons" role="tab" aria-selected="false" onclick="switchPlan('rollons')">Ready-to-Sell Roll-Ons (50 Pcs MOQ)</button>
       </div>
       <div class="jump-pills">
-        <a href="#budget-25k">Under ₹25,000</a>
-        <a href="#budget-50k">Under ₹50,000</a>
-        <a href="#budget-1l">Under ₹1,00,000</a>
+        <a href="#budget-25k" onclick="return jumpBudget('25k')">Under ₹25,000</a>
+        <a href="#budget-50k" onclick="return jumpBudget('50k')">Under ₹50,000</a>
+        <a href="#budget-1l" onclick="return jumpBudget('1l')">Under ₹1,00,000</a>
       </div>
     </article>
 
@@ -333,7 +335,7 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
 
     <!-- ==================== TAB 2: READY-TO-SELL ROLL-ONS ==================== -->
     <div id="panelRollons" class="plan-panel">
-      <section class="content-card">
+      <section class="content-card" id="roll-25k">
         <span class="tier-badge">Ready Roll-Ons · Under ₹25,000</span>
         <h2>Roll-On Plan 1: 400 Ready-to-Sell 6ml Roll-Ons (8 Fragrances × 50 Pcs MOQ)</h2>
         <p>Zero bottling or filling needed — unpack and start selling immediately on day 1.</p>
@@ -356,7 +358,7 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
         <p>Add approx. <strong>₹800 – ₹1,600</strong> PAN-India shipping (₹80–₹160/kg) → delivered for <strong>~₹20,500 – ₹21,200</strong> (under ₹25,000).</p>
       </section>
 
-      <section class="content-card">
+      <section class="content-card" id="roll-50k">
         <span class="tier-badge">Ready Roll-Ons · Under ₹50,000</span>
         <h2>Roll-On Plan 2: 700 Ready-to-Sell 6ml Roll-Ons (14 Fragrances × 50 Pcs MOQ)</h2>
         <p>Wide counter variety covering French, Arabian Oud, Floral, and Everyday bestsellers — ready to sell at ₹150–₹250 per bottle.</p>
@@ -385,7 +387,7 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
         <p>Add approx. <strong>₹1,500 – ₹2,800</strong> PAN-India shipping → delivered for <strong>~₹41,500 – ₹43,000</strong> (comfortably under ₹50,000).</p>
       </section>
 
-      <section class="content-card">
+      <section class="content-card" id="roll-1l">
         <span class="tier-badge">Ready Roll-Ons · Under ₹1,00,000</span>
         <h2>Roll-On Plan 3: 700 Premium 12ml Roll-Ons (14 Fragrances × 50 Pcs MOQ)</h2>
         <p>Full-size 12ml ready-to-sell bottles (including Kannauj Mitti Attar, Dior Sauvage, Khamrah, and Wisal Dahab) for higher per-bottle retail value.</p>
@@ -438,6 +440,13 @@ function switchPlan(mode){
   document.getElementById('tabRollons').classList.toggle('active', mode==='rollons');
   document.getElementById('tabOils').setAttribute('aria-selected', mode==='oils' ? 'true' : 'false');
   document.getElementById('tabRollons').setAttribute('aria-selected', mode==='rollons' ? 'true' : 'false');
+}
+function jumpBudget(tier){
+  const isRoll = document.getElementById('panelRollons').classList.contains('active');
+  const targetId = (isRoll ? 'roll-' : 'budget-') + tier;
+  const el = document.getElementById(targetId);
+  if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+  return false;
 }
 </script>
 <footer class="site-footer">
