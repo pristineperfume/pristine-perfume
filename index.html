@@ -172,11 +172,7 @@ body{
 
 /* ===== HERO (CONTRAST FIX) ===== */
 .hero{
-  min-height:420px;
   padding:64px 20px 56px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
   background:
     linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.58)),
     url('./hero-bg.webp');
@@ -185,9 +181,11 @@ body{
   color:#fff;
 }
 .hero-inner{max-width:1100px;margin:0 auto;width:100%;}
+.hero h1{margin:0 0 14px;line-height:1.25;}
 @media(max-width:768px){
-  .hero{min-height:360px;padding:44px 18px 40px;}
-  .hero h1{font-size:28px;line-height:1.25;margin:0 0 12px;}
+  .hero{padding:40px 18px 36px;}
+  .hero h1{font-size:26px;line-height:1.25;min-height:132px;margin:0 0 10px;}
+  .hero p{min-height:52px;}
   .hero-actions{display:flex;flex-wrap:wrap;gap:10px;}
   .hero-actions .btn{margin-right:0;}
 }
@@ -635,7 +633,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="navbar">
   <div class="logo">
-    <a href="./index.html"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Pristine Perfume" width="120" height="36" decoding="async"></picture></a>
+    <a href="./"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Pristine Perfume" width="120" height="36" decoding="async"></picture></a>
   </div>
 
   <div class="pinned-mobile-links">
@@ -652,7 +650,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </button>
 
   <div class="nav-row">
-    <a href="./index.html" class="active">Home</a>
+    <a href="./" class="active">Home</a>
     <a href="./shop.html">Shop</a>
     <a href="./pricelist.html">Price List</a>
     <a href="./about.html">About</a>
@@ -853,7 +851,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div>
       <p class="footer-heading">Quick Links</p>
       <ul>
-        <li><a href="./index.html">Home</a></li>
+        <li><a href="./">Home</a></li>
         <li><a href="./shop.html">Shop Kannauj Attars</a></li>
         <li><a href="./pricelist.html">Wholesale Price List</a></li>
         <li><a href="./blog.html">Fragrance Knowledge Hub</a></li>
