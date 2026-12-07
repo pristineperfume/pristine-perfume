@@ -28,9 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:image" content="https://pristineperfume.in/mitti-attar.jpg">
 <link rel="icon" href="favicon.png">
 <link rel="preload" as="image" href="./hero-bg.webp" fetchpriority="high">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=optional">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=optional" rel="stylesheet">
 
 <style>
 html,body{margin:0;padding:0;width:100%;overflow-x:hidden;}
@@ -181,18 +179,18 @@ body{
   color:#fff;
 }
 .hero-inner{max-width:1100px;margin:0 auto;width:100%;}
-.hero h1{margin:0 0 14px;line-height:1.25;}
-@media(max-width:768px){
-  .hero{padding:40px 18px 36px;}
-  .hero h1{font-size:26px;line-height:1.25;min-height:132px;margin:0 0 10px;}
-  .hero p{min-height:52px;}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;}
-  .hero-actions .btn{margin-right:0;}
-}
 .hero h1{
   font-family:'Cinzel', serif;
   font-size:42px;
+  line-height:1.25;
   max-width:900px;
+  margin:0 0 14px;
+}
+@media(max-width:768px){
+  .hero{padding:40px 18px 36px;}
+  .hero h1{font-size:28px;line-height:1.25;margin:0 0 12px;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;}
+  .hero-actions .btn{margin-right:0;}
 }
 .hero p{
   max-width:650px;
