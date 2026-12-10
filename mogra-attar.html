@@ -119,6 +119,19 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
   .product-details h1,.article-hero h1{font-size:26px;}
   .content-card{padding:20px;}
 }
+
+.review-box{background:#f8f6f2;border:1px solid #e6dfd2;border-radius:12px;padding:22px;margin-top:14px;}
+.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+.review-box label{display:block;font-size:13.5px;font-weight:600;color:#222;margin-bottom:5px;}
+.review-box input,.review-box textarea,.review-box select{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-family:'Playfair Display',serif;font-size:14.5px;background:#fff;color:#111;}
+.review-box textarea{min-height:84px;resize:vertical;}
+.star-picker{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.star-btn{background:#fff;border:1px solid #d8cfc0;border-radius:8px;padding:6px 11px;font-size:16px;cursor:pointer;color:#b8860b;line-height:1;}
+.star-btn.active{background:#111;color:#f5c542;border-color:#111;}
+.review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center;}
+.review-note{font-size:12.5px;color:#555;margin:10px 0 0;}
+@media(max-width:640px){.review-grid{grid-template-columns:1fr;}}
+
 </style>
 </head>
 <body>
@@ -186,6 +199,41 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
       <div class="faq-item"><h3>What is the price of Mogra Attar at Pristine Perfume?</h3><p>Mogra Attar starts at ₹185 for 50ml, ₹335 for 100ml, ₹780 for 250ml, ₹1,500 for 500ml, and ₹3,000 per 1kg wholesale pack.</p></div><div class="faq-item"><h3>Is Mogra Attar alcohol-free?</h3><p>Yes, our Kannauj Mogra Attar is 100% alcohol-free and oil-based, safe for daily wear and festive use.</p></div><div class="faq-item"><h3>When is the best time to wear Mogra Attar?</h3><p>Mogra shines in Indian summers, evening gatherings, weddings, and temple/festive occasions.</p></div>
     </section>
   </div>
+    <section class="content-card" id="customer-reviews">
+      <h2>Customer Reviews &amp; Feedback</h2>
+      <p>Tried our <strong>Mogra (Jasmine) Attar</strong>? Share your honest experience below—verified buyer reviews help fellow fragrance lovers and retailers choose with confidence.</p>
+      <form class="review-box" onsubmit="submitProductReview(event, 'Mogra (Jasmine) Attar')">
+        <label>Your Rating</label>
+        <div class="star-picker" role="radiogroup" aria-label="Star rating">
+          <button type="button" class="star-btn" data-val="1" onclick="setReviewStars(1)" aria-label="1 star">★</button>
+          <button type="button" class="star-btn" data-val="2" onclick="setReviewStars(2)" aria-label="2 stars">★★</button>
+          <button type="button" class="star-btn" data-val="3" onclick="setReviewStars(3)" aria-label="3 stars">★★★</button>
+          <button type="button" class="star-btn" data-val="4" onclick="setReviewStars(4)" aria-label="4 stars">★★★★</button>
+          <button type="button" class="star-btn active" data-val="5" onclick="setReviewStars(5)" aria-label="5 stars">★★★★★</button>
+        </div>
+        <input type="hidden" id="revStars" value="5">
+        <div class="review-grid">
+          <div>
+            <label for="revName">Your Name *</label>
+            <input type="text" id="revName" required placeholder="e.g. Aarif Khan">
+          </div>
+          <div>
+            <label for="revCity">City (Optional)</label>
+            <input type="text" id="revCity" placeholder="e.g. Delhi / Mumbai">
+          </div>
+        </div>
+        <div>
+          <label for="revText">Your Review *</label>
+          <textarea id="revText" required placeholder="How did you find the fragrance longevity, projection, and purity?"></textarea>
+        </div>
+        <div class="review-actions">
+          <button type="submit" class="btn-main btn-upi">Submit Review via WhatsApp</button>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJD8nxkLJlnjkRJn5bO7Vgs8g" target="_blank" rel="noopener" class="btn-main btn-dark">Review Us on Google ★</a>
+        </div>
+        <p class="review-note">Reviews are published after quick order verification to keep feedback 100% authentic.</p>
+      </form>
+    </section>
+
 </main>
 <footer class="site-footer">
   <div class="site-footer-inner">
@@ -524,5 +572,29 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
   ]
 }
 </script>
+
+<script>
+function setReviewStars(n){
+  document.getElementById('revStars').value = n;
+  document.querySelectorAll('.star-btn').forEach(function(b){
+    b.classList.toggle('active', Number(b.getAttribute('data-val')) === n);
+  });
+}
+function submitProductReview(e, prodName){
+  e.preventDefault();
+  var name = document.getElementById('revName').value.trim();
+  var city = document.getElementById('revCity').value.trim();
+  var text = document.getElementById('revText').value.trim();
+  var stars = document.getElementById('revStars').value || '5';
+  if(!name || !text) return;
+  var msg = 'Hello Pristine Perfume, here is my verified product review:%0A'
+    + 'Product: ' + encodeURIComponent(prodName) + '%0A'
+    + 'Rating: ' + stars + '/5 Stars%0A'
+    + 'Name: ' + encodeURIComponent(name) + (city ? ' (' + encodeURIComponent(city) + ')' : '') + '%0A'
+    + 'Review: ' + encodeURIComponent(text);
+  window.open('https://wa.me/917985494998?text=' + msg, '_blank', 'noopener');
+}
+</script>
+
 </body>
 </html>

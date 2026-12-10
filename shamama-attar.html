@@ -111,6 +111,19 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
   .product-details h1,.article-hero h1{font-size:26px;}
   .content-card{padding:22px;}
 }
+
+.review-box{background:#f8f6f2;border:1px solid #e6dfd2;border-radius:12px;padding:22px;margin-top:14px;}
+.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+.review-box label{display:block;font-size:13.5px;font-weight:600;color:#222;margin-bottom:5px;}
+.review-box input,.review-box textarea,.review-box select{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-family:'Playfair Display',serif;font-size:14.5px;background:#fff;color:#111;}
+.review-box textarea{min-height:84px;resize:vertical;}
+.star-picker{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.star-btn{background:#fff;border:1px solid #d8cfc0;border-radius:8px;padding:6px 11px;font-size:16px;cursor:pointer;color:#b8860b;line-height:1;}
+.star-btn.active{background:#111;color:#f5c542;border-color:#111;}
+.review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center;}
+.review-note{font-size:12.5px;color:#555;margin:10px 0 0;}
+@media(max-width:640px){.review-grid{grid-template-columns:1fr;}}
+
 </style>
 <meta property="article:modified_time" content="2026-12-09">
 </head>
@@ -174,7 +187,42 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
       <div class="faq-item"><h3>What does Kannauj Shamama Attar smell like?</h3><p>Shamama opens with warm saffron, cardamom, and exotic spices, drying down into a rich, sweet-woody amber and sandalwood finish.</p></div><div class="faq-item"><h3>Why is Shamama Attar best for winter?</h3><p>Its dense spicy-resinous botanical profile naturally feels warming and projects powerfully in cool evening and winter air.</p></div><div class="faq-item"><h3>Do you supply wholesale Shamama Attar in bulk?</h3><p>Yes — we supply multiple grades of Kannauj Shamama in 100g, 250g, 500g, and 1kg+ aluminum canisters. Contact us on WhatsApp (+91 79854 94998) for bulk quotes.</p></div>
     </section>
 
-    <section class="content-card">
+        <section class="content-card" id="customer-reviews">
+      <h2>Customer Reviews &amp; Feedback</h2>
+      <p>Tried our <strong>Shamama Attar (Kannauj)</strong>? Share your honest experience below—verified buyer reviews help fellow fragrance lovers and retailers choose with confidence.</p>
+      <form class="review-box" onsubmit="submitProductReview(event, 'Shamama Attar (Kannauj)')">
+        <label>Your Rating</label>
+        <div class="star-picker" role="radiogroup" aria-label="Star rating">
+          <button type="button" class="star-btn" data-val="1" onclick="setReviewStars(1)" aria-label="1 star">★</button>
+          <button type="button" class="star-btn" data-val="2" onclick="setReviewStars(2)" aria-label="2 stars">★★</button>
+          <button type="button" class="star-btn" data-val="3" onclick="setReviewStars(3)" aria-label="3 stars">★★★</button>
+          <button type="button" class="star-btn" data-val="4" onclick="setReviewStars(4)" aria-label="4 stars">★★★★</button>
+          <button type="button" class="star-btn active" data-val="5" onclick="setReviewStars(5)" aria-label="5 stars">★★★★★</button>
+        </div>
+        <input type="hidden" id="revStars" value="5">
+        <div class="review-grid">
+          <div>
+            <label for="revName">Your Name *</label>
+            <input type="text" id="revName" required placeholder="e.g. Aarif Khan">
+          </div>
+          <div>
+            <label for="revCity">City (Optional)</label>
+            <input type="text" id="revCity" placeholder="e.g. Delhi / Mumbai">
+          </div>
+        </div>
+        <div>
+          <label for="revText">Your Review *</label>
+          <textarea id="revText" required placeholder="How did you find the fragrance longevity, projection, and purity?"></textarea>
+        </div>
+        <div class="review-actions">
+          <button type="submit" class="btn-main btn-upi">Submit Review via WhatsApp</button>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJD8nxkLJlnjkRJn5bO7Vgs8g" target="_blank" rel="noopener" class="btn-main btn-dark">Review Us on Google ★</a>
+        </div>
+        <p class="review-note">Reviews are published after quick order verification to keep feedback 100% authentic.</p>
+      </form>
+    </section>
+
+<section class="content-card">
       <h2>Explore More Kannauj Attars</h2>
       <div class="related-grid"><a class="related-link" href="./mitti-attar.html">Mitti Attar (Kannauj)<span>Explore Kannauj Attar →</span></a><a class="related-link" href="./rose-attar.html">Rose (Gulab) Attar<span>Explore Kannauj Attar →</span></a><a class="related-link" href="./sandalwood-attar.html">Pure Sandalwood (Chandan) Attar<span>Explore Kannauj Attar →</span></a><a class="related-link" href="./oud-attar.html">Pure Oud Attar (Agarwood)<span>Explore Kannauj Attar →</span></a><a class="related-link" href="./ruh-khus-attar.html">Pure Ruh Khus (Kannauj Vetiver)<span>Explore Kannauj Attar →</span></a></div>
     </section>
@@ -301,5 +349,29 @@ function toggleMobileNav(){document.querySelector('.nav-row').classList.toggle('
     }
   ]
 }</script>
+
+<script>
+function setReviewStars(n){
+  document.getElementById('revStars').value = n;
+  document.querySelectorAll('.star-btn').forEach(function(b){
+    b.classList.toggle('active', Number(b.getAttribute('data-val')) === n);
+  });
+}
+function submitProductReview(e, prodName){
+  e.preventDefault();
+  var name = document.getElementById('revName').value.trim();
+  var city = document.getElementById('revCity').value.trim();
+  var text = document.getElementById('revText').value.trim();
+  var stars = document.getElementById('revStars').value || '5';
+  if(!name || !text) return;
+  var msg = 'Hello Pristine Perfume, here is my verified product review:%0A'
+    + 'Product: ' + encodeURIComponent(prodName) + '%0A'
+    + 'Rating: ' + stars + '/5 Stars%0A'
+    + 'Name: ' + encodeURIComponent(name) + (city ? ' (' + encodeURIComponent(city) + ')' : '') + '%0A'
+    + 'Review: ' + encodeURIComponent(text);
+  window.open('https://wa.me/917985494998?text=' + msg, '_blank', 'noopener');
+}
+</script>
+
 </body>
 </html>
