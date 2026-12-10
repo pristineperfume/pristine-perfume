@@ -227,7 +227,8 @@ const P_NAME = "Mitti Attar (Kannauj)";
 function updPrice(){const s=document.getElementById('sizeSel').value;document.getElementById('priceTag').textContent='₹'+P_PRICES[s];}
 function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=P_PRICES[s];const note=encodeURIComponent(P_NAME+' ('+s+') - Pristine Perfume');window.location.href='upi://pay?pa=pristineperfume@upi&pn=Pristine%20Perfume&am='+amt+'&cu=INR&tn='+note;}
 </script>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Mitti Attar (Kannauj)",
@@ -244,7 +245,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 660,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mitti-attar.html"
+      "url": "https://pristineperfume.in/mitti-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -252,7 +289,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 1285,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mitti-attar.html"
+      "url": "https://pristineperfume.in/mitti-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -260,7 +333,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 3125,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mitti-attar.html"
+      "url": "https://pristineperfume.in/mitti-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -268,7 +377,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 6250,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mitti-attar.html"
+      "url": "https://pristineperfume.in/mitti-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -276,11 +421,49 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 12500,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mitti-attar.html"
+      "url": "https://pristineperfume.in/mitti-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -289,7 +472,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "What is the price of original Kannauj Mitti Attar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At Pristine Perfume, authentic Kannauj Mitti Attar starts at ₹660 for 50ml, ₹1,285 for 100ml, ₹3,125 for 250ml, ₹6,250 for 500ml, and ₹12,500 per 1kg wholesale aluminum canister."
+        "text": "At Pristine Perfume, authentic Kannauj Mitti Attar starts at \u20b9660 for 50ml, \u20b91,285 for 100ml, \u20b93,125 for 250ml, \u20b96,250 for 500ml, and \u20b912,500 per 1kg wholesale aluminum canister."
       }
     },
     {
@@ -309,8 +492,10 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -333,6 +518,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "item": "https://pristineperfume.in/mitti-attar.html"
     }
   ]
-}</script>
+}
+</script>
 </body>
 </html>

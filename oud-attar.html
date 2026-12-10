@@ -227,7 +227,8 @@ const P_NAME = "Pure Oud Attar (Agarwood)";
 function updPrice(){const s=document.getElementById('sizeSel').value;document.getElementById('priceTag').textContent='₹'+P_PRICES[s];}
 function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=P_PRICES[s];const note=encodeURIComponent(P_NAME+' ('+s+') - Pristine Perfume');window.location.href='upi://pay?pa=pristineperfume@upi&pn=Pristine%20Perfume&am='+amt+'&cu=INR&tn='+note;}
 </script>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Pure Oud Attar (Agarwood)",
@@ -244,7 +245,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 560,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/oud-attar.html"
+      "url": "https://pristineperfume.in/oud-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -252,7 +289,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 1085,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/oud-attar.html"
+      "url": "https://pristineperfume.in/oud-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -260,7 +333,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 2625,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/oud-attar.html"
+      "url": "https://pristineperfume.in/oud-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -268,7 +377,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 5250,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/oud-attar.html"
+      "url": "https://pristineperfume.in/oud-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -276,11 +421,49 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 10500,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/oud-attar.html"
+      "url": "https://pristineperfume.in/oud-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -289,7 +472,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "What is the price of Oud Attar at Pristine Perfume?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our Oud Attar starts at ₹560 for 50ml, ₹1,085 for 100ml, ₹2,625 for 250ml, ₹5,250 for 500ml, and ₹10,500 per 1kg wholesale canister."
+        "text": "Our Oud Attar starts at \u20b9560 for 50ml, \u20b91,085 for 100ml, \u20b92,625 for 250ml, \u20b95,250 for 500ml, and \u20b910,500 per 1kg wholesale canister."
       }
     },
     {
@@ -297,7 +480,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "Do you also supply Oud Al Hind, Kashmiri Oud, and raw agarwood chips?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — message us on WhatsApp (+91 79854 94998) for current harvest rates on Oud Al Hind, Kashmiri Oud, and resinous agarwood chips."
+        "text": "Yes \u2014 message us on WhatsApp (+91 79854 94998) for current harvest rates on Oud Al Hind, Kashmiri Oud, and resinous agarwood chips."
       }
     },
     {
@@ -305,12 +488,14 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "How should Pure Oud Attar be applied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply a tiny dab on pulse points (wrists, behind ears, or collar). Because it is highly concentrated, 1–2 drops last all day."
+        "text": "Apply a tiny dab on pulse points (wrists, behind ears, or collar). Because it is highly concentrated, 1\u20132 drops last all day."
       }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -333,6 +518,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "item": "https://pristineperfume.in/oud-attar.html"
     }
   ]
-}</script>
+}
+</script>
 </body>
 </html>

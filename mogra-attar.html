@@ -231,7 +231,8 @@ const P_PRICES={"50ml": 185, "100ml": 335, "250ml": 780, "500ml": 1500, "1kg": 3
 function updPrice(){const s=document.getElementById('sizeSel').value;document.getElementById('priceTag').textContent='₹'+P_PRICES[s];}
 function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=P_PRICES[s];window.location.href='upi://pay?pa=pristineperfume@upi&pn=Pristine%20Perfume&am='+amt+'&cu=INR&tn='+encodeURIComponent('Mogra Attar ('+s+') - Pristine Perfume');}
 </script>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Mogra Attar",
@@ -248,7 +249,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 185,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mogra-attar.html"
+      "url": "https://pristineperfume.in/mogra-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -256,7 +293,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 335,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mogra-attar.html"
+      "url": "https://pristineperfume.in/mogra-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -264,7 +337,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 780,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mogra-attar.html"
+      "url": "https://pristineperfume.in/mogra-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -272,7 +381,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 1500,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mogra-attar.html"
+      "url": "https://pristineperfume.in/mogra-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -280,11 +425,49 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 3000,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/mogra-attar.html"
+      "url": "https://pristineperfume.in/mogra-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -293,7 +476,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "What is the price of Mogra Attar at Pristine Perfume?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mogra Attar starts at ₹185 for 50ml, ₹335 for 100ml, ₹780 for 250ml, ₹1,500 for 500ml, and ₹3,000 per 1kg wholesale pack."
+        "text": "Mogra Attar starts at \u20b9185 for 50ml, \u20b9335 for 100ml, \u20b9780 for 250ml, \u20b91,500 for 500ml, and \u20b93,000 per 1kg wholesale pack."
       }
     },
     {
@@ -313,8 +496,10 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -337,6 +522,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "item": "https://pristineperfume.in/mogra-attar.html"
     }
   ]
-}</script>
+}
+</script>
 </body>
 </html>

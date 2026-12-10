@@ -227,7 +227,8 @@ const P_NAME = "Pure Sandalwood (Chandan) Attar";
 function updPrice(){const s=document.getElementById('sizeSel').value;document.getElementById('priceTag').textContent='₹'+P_PRICES[s];}
 function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=P_PRICES[s];const note=encodeURIComponent(P_NAME+' ('+s+') - Pristine Perfume');window.location.href='upi://pay?pa=pristineperfume@upi&pn=Pristine%20Perfume&am='+amt+'&cu=INR&tn='+note;}
 </script>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Pure Sandalwood (Chandan) Attar",
@@ -244,7 +245,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 485,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/sandalwood-attar.html"
+      "url": "https://pristineperfume.in/sandalwood-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -252,7 +289,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 935,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/sandalwood-attar.html"
+      "url": "https://pristineperfume.in/sandalwood-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -260,7 +333,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 2250,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/sandalwood-attar.html"
+      "url": "https://pristineperfume.in/sandalwood-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -268,7 +377,43 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 4500,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/sandalwood-attar.html"
+      "url": "https://pristineperfume.in/sandalwood-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     },
     {
       "@type": "Offer",
@@ -276,11 +421,49 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "price": 9000,
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock",
-      "url": "https://pristineperfume.in/sandalwood-attar.html"
+      "url": "https://pristineperfume.in/sandalwood-attar.html",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 15,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn",
+        "url": "https://pristineperfume.in/return-policy.html"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": 80,
+          "currency": "INR"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "maxValue": 7,
+            "unitCode": "DAY"
+          }
+        }
+      }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -289,7 +472,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "What is the price of Sandal (Chandan) Attar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pristine Perfume's Sandal (Chandan) Attar is available at ₹485 (50ml), ₹935 (100ml), ₹2,250 (250ml), ₹4,500 (500ml), and ₹9,000 per 1kg wholesale canister."
+        "text": "Pristine Perfume's Sandal (Chandan) Attar is available at \u20b9485 (50ml), \u20b9935 (100ml), \u20b92,250 (250ml), \u20b94,500 (500ml), and \u20b99,000 per 1kg wholesale canister."
       }
     },
     {
@@ -305,12 +488,14 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "name": "Is Chandan Attar suitable for summer and daily office wear?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — its soft, soothing woody projection feels clean and non-overpowering in all seasons."
+        "text": "Yes \u2014 its soft, soothing woody projection feels clean and non-overpowering in all seasons."
       }
     }
   ]
-}</script>
-<script type="application/ld+json">{
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -333,6 +518,7 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
       "item": "https://pristineperfume.in/sandalwood-attar.html"
     }
   ]
-}</script>
+}
+</script>
 </body>
 </html>
