@@ -567,6 +567,11 @@ body{
 
 
 main p a, main li a, .direct-contact a, .article-content a, .article p a{text-decoration:underline;text-underline-offset:3px;}
+
+.product-card .img-link{display:block;text-decoration:none;}
+.product-info h2 a{color:inherit;text-decoration:none;}
+.product-info h2 a:hover{text-decoration:underline;}
+.product-details-link{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:600;color:#0F766E;text-decoration:underline;text-underline-offset:3px;}
 </style>
 </head>
 <body>
@@ -617,9 +622,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="shop-container">
   <div class="product-grid" id="productGrid">
     <div class="product-card" data-id="mitti-attar">
-      <picture><source srcset="mitti-attar.webp" type="image/webp"><img src="mitti-attar.jpg" alt="Mitti Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="./mitti-attar.html"><picture><source srcset="mitti-attar.webp" type="image/webp"><img src="mitti-attar.jpg" alt="Mitti Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>Mitti Attar</h2>
+        <h2><a href="./mitti-attar.html">Mitti Attar</a></h2>
         <p class="desc">The iconic scent of rain-soaked earth, Kannauj's signature fragrance distilled from baked clay.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Mitti Attar" onchange="updatePrice('mitti-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -629,12 +634,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <button class="btn-cart" onclick="addToCart('mitti-attar')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('mitti-attar')">Buy Now</button>
         </div>
+        <a href="./mitti-attar.html" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>
     <div class="product-card" data-id="rose-gulab-attar">
-      <picture><source srcset="rose-gulab-attar.webp" type="image/webp"><img src="rose-gulab-attar.jpg" alt="Rose (Gulab) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="./rose-attar.html"><picture><source srcset="rose-gulab-attar.webp" type="image/webp"><img src="rose-gulab-attar.jpg" alt="Rose (Gulab) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>Rose (Gulab) Attar</h2>
+        <h2><a href="./rose-attar.html">Rose (Gulab) Attar</a></h2>
         <p class="desc">Pure, floral rose attar distilled from fresh petals — timeless, romantic and long-lasting.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Rose (Gulab) Attar" onchange="updatePrice('rose-gulab-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -644,12 +650,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <button class="btn-cart" onclick="addToCart('rose-gulab-attar')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('rose-gulab-attar')">Buy Now</button>
         </div>
+        <a href="./rose-attar.html" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>
     <div class="product-card" data-id="sandal-chandan-attar">
-      <picture><source srcset="sandal-chandan-attar.webp" type="image/webp"><img src="sandal-chandan-attar.jpg" alt="Sandal (Chandan) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="./sandalwood-attar.html"><picture><source srcset="sandal-chandan-attar.webp" type="image/webp"><img src="sandal-chandan-attar.jpg" alt="Sandal (Chandan) Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>Sandal (Chandan) Attar</h2>
+        <h2><a href="./sandalwood-attar.html">Sandal (Chandan) Attar</a></h2>
         <p class="desc">Warm, woody sandalwood attar known for its calming, grounding aroma and daily-wear versatility.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Sandal (Chandan) Attar" onchange="updatePrice('sandal-chandan-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -659,12 +666,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <button class="btn-cart" onclick="addToCart('sandal-chandan-attar')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('sandal-chandan-attar')">Buy Now</button>
         </div>
+        <a href="./sandalwood-attar.html" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>
     <div class="product-card" data-id="oud-attar">
-      <picture><source srcset="oud-attar.webp" type="image/webp"><img src="oud-attar.jpg" alt="Oud Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="./oud-attar.html"><picture><source srcset="oud-attar.webp" type="image/webp"><img src="oud-attar.jpg" alt="Oud Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>Oud Attar</h2>
+        <h2><a href="./oud-attar.html">Oud Attar</a></h2>
         <p class="desc">Rich, deep agarwood attar with bold, long-lasting projection — a favorite among connoisseurs.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Oud Attar" onchange="updatePrice('oud-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -674,12 +682,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <button class="btn-cart" onclick="addToCart('oud-attar')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('oud-attar')">Buy Now</button>
         </div>
+        <a href="./oud-attar.html" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>
     <div class="product-card" data-id="mogra-attar">
-      <picture><source srcset="mogra-attar.webp" type="image/webp"><img src="mogra-attar.jpg" alt="Mogra Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="./mogra-attar.html"><picture><source srcset="mogra-attar.webp" type="image/webp"><img src="mogra-attar.jpg" alt="Mogra Attar - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>Mogra Attar</h2>
+        <h2><a href="./mogra-attar.html">Mogra Attar</a></h2>
         <p class="desc">Sweet, heady jasmine-mogra attar capturing the essence of Indian summer blooms.</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for Mogra Attar" onchange="updatePrice('mogra-attar')"><option value="50ml">50ml</option><option value="100ml">100ml</option><option value="250ml">250ml</option><option value="500ml">500ml</option><option value="1kg">1kg</option></select>
@@ -689,6 +698,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <button class="btn-cart" onclick="addToCart('mogra-attar')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('mogra-attar')">Buy Now</button>
         </div>
+        <a href="./mogra-attar.html" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>
   </div>
@@ -771,17 +781,26 @@ fetch('products.json')
     updateCartUI();
   });
 
+const PRODUCT_URLS = {
+  'mitti-attar': './mitti-attar.html',
+  'rose-gulab-attar': './rose-attar.html',
+  'sandal-chandan-attar': './sandalwood-attar.html',
+  'oud-attar': './oud-attar.html',
+  'mogra-attar': './mogra-attar.html'
+};
+
 function renderProducts(){
   const grid = document.getElementById('productGrid');
   grid.innerHTML = PRODUCTS.map(p => {
     const sizes = Object.keys(p.prices);
     const options = sizes.map(s => `<option value="${s}">${s}</option>`).join('');
     const firstPrice = p.prices[sizes[0]];
+    const detailUrl = PRODUCT_URLS[p.id] || './shop.html';
     return `
     <div class="product-card" data-id="${p.id}">
-      <picture><source srcset="${p.webp || p.img}" type="image/webp"><img src="${p.img}" alt="${p.name} - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture>
+      <a class="img-link" href="${detailUrl}" aria-label="View ${p.name} details and reviews"><picture><source srcset="${p.webp || p.img}" type="image/webp"><img src="${p.img}" alt="${p.name} - Kannauj Attar" width="300" height="260" loading="lazy" decoding="async"></picture></a>
       <div class="product-info">
-        <h2>${p.name}</h2>
+        <h2><a href="${detailUrl}">${p.name}</a></h2>
         <p class="desc">${p.desc}</p>
         <div class="variant-row">
           <select class="size-select" aria-label="Select size for ${p.name}" onchange="updatePrice('${p.id}')">${options}</select>
@@ -791,6 +810,7 @@ function renderProducts(){
           <button class="btn-cart" onclick="addToCart('${p.id}')">Add to Cart</button>
           <button class="btn-buy" onclick="buyNow('${p.id}')">Buy Now</button>
         </div>
+        <a href="${detailUrl}" class="product-details-link">View Full Details &amp; Reviews →</a>
       </div>
     </div>`;
   }).join('');

@@ -117,9 +117,11 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
 .review-box label{display:block;font-size:13.5px;font-weight:600;color:#222;margin-bottom:5px;}
 .review-box input,.review-box textarea,.review-box select{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-family:'Playfair Display',serif;font-size:14.5px;background:#fff;color:#111;}
 .review-box textarea{min-height:84px;resize:vertical;}
-.star-picker{display:flex;gap:6px;margin-bottom:14px;}
-.star-btn{background:#fff;border:1px solid #d8cfc0;border-radius:8px;padding:6px 11px;font-size:18px;cursor:pointer;color:#b8860b;line-height:1;}
-.star-btn.active{background:#111;color:#f5c542;border-color:#111;}
+.star-picker{display:inline-flex;align-items:center;gap:4px;margin-bottom:14px;}
+.star-btn{background:none;border:none;padding:2px 4px;font-size:30px;cursor:pointer;color:#d1ccc2;line-height:1;transition:transform .15s ease,color .15s ease;}
+.star-btn.filled{color:#e5a00d;}
+.star-btn:active{transform:scale(0.92);}
+.star-label{font-size:14px;font-weight:700;color:#222;margin-left:8px;}
 .review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center;}
 .review-note{font-size:12.5px;color:#555;margin:10px 0 0;}
 @media(max-width:640px){.review-grid{grid-template-columns:1fr;}}
@@ -196,11 +198,12 @@ main p a,main li a{color:#0b6cc1;text-decoration:underline;text-underline-offset
       <form class="review-box" onsubmit="submitProductReview(event, 'Pure Oud Attar (Agarwood)')">
         <label>Your Rating</label>
         <div class="star-picker" role="radiogroup" aria-label="Star rating">
-          <button type="button" class="star-btn" data-val="1" onclick="setReviewStars(1)" aria-label="1 star">★</button>
-          <button type="button" class="star-btn" data-val="2" onclick="setReviewStars(2)" aria-label="2 stars">★★</button>
-          <button type="button" class="star-btn" data-val="3" onclick="setReviewStars(3)" aria-label="3 stars">★★★</button>
-          <button type="button" class="star-btn" data-val="4" onclick="setReviewStars(4)" aria-label="4 stars">★★★★</button>
-          <button type="button" class="star-btn active" data-val="5" onclick="setReviewStars(5)" aria-label="5 stars">★★★★★</button>
+          <button type="button" class="star-btn filled" data-val="1" onclick="setReviewStars(1)" aria-label="1 out of 5 stars">★</button>
+          <button type="button" class="star-btn filled" data-val="2" onclick="setReviewStars(2)" aria-label="2 out of 5 stars">★</button>
+          <button type="button" class="star-btn filled" data-val="3" onclick="setReviewStars(3)" aria-label="3 out of 5 stars">★</button>
+          <button type="button" class="star-btn filled" data-val="4" onclick="setReviewStars(4)" aria-label="4 out of 5 stars">★</button>
+          <button type="button" class="star-btn filled" data-val="5" onclick="setReviewStars(5)" aria-label="5 out of 5 stars">★</button>
+          <span class="star-label" id="starLabel">5 / 5</span>
         </div>
         <input type="hidden" id="revStars" value="5">
         <div class="review-grid">
@@ -574,8 +577,10 @@ function buyDirect(){const s=document.getElementById('sizeSel').value;const amt=
 function setReviewStars(n){
   document.getElementById('revStars').value = n;
   document.querySelectorAll('.star-btn').forEach(function(b){
-    b.classList.toggle('active', Number(b.getAttribute('data-val')) === n);
+    b.classList.toggle('filled', Number(b.getAttribute('data-val')) <= n);
   });
+  var lbl = document.getElementById('starLabel');
+  if(lbl) lbl.textContent = n + ' / 5';
 }
 function submitProductReview(e, prodName){
   e.preventDefault();
