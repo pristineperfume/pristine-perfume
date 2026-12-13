@@ -1,12 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PLDG8NTZ');</script>
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
 <title>Natural vs. Synthetic Scents Guide | Pristine Perfume</title>
 <link rel="canonical" href="https://pristineperfume.in/natural-vs-synthetic-scents.html">
@@ -431,7 +426,6 @@ gtag('config', 'G-QVKH6XZLM4');
 </script>
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PLDG8NTZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="navbar">
   <div class="logo">
     <a href="./"><picture><source srcset="logo.webp" type="image/webp"><img src="logo.png" alt="Pristine Perfume" width="120" height="36" decoding="async"></picture></a>
@@ -667,6 +661,19 @@ function toggleMobileNav(){
     }
   ]
 }
+</script>
+<script>
+document.addEventListener('click', function(e){
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+  if(a && typeof gtag === 'function'){
+    gtag('event', 'whatsapp_click', {
+      event_category: 'lead',
+      event_label: window.location.pathname,
+      link_text: (a.textContent || '').trim().slice(0, 60) || 'floating_whatsapp',
+      transport_type: 'beacon'
+    });
+  }
+});
 </script>
 </body>
 </html>
