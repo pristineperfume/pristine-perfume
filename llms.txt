@@ -35,6 +35,12 @@
 - [Mukhallat Badar Attar Blend](https://pristineperfume.in/mukhallat-badar-attar-blend.html)
 - [Natural vs. Synthetic Scents](https://pristineperfume.in/natural-vs-synthetic-scents.html)
 
+## Machine-Readable Data & Bulk Catalogs
+
+- [Full Wholesale Price List CSV (740+ Fragrances)](https://pristineperfume.in/pricelist.csv): Raw CSV with 1 Kg, 500 g, 250 g, 100 g, 50 g, and 25 g INR wholesale rates across Indian Traditional, Arabian & Oud, French & Designer, and Ajmal Inspired categories.
+- [Retail Products JSON](https://pristineperfume.in/products.json): Structured JSON feed for online retail SKUs (50ml to 1kg) with INR prices.
+- [XML Sitemap](https://pristineperfume.in/sitemap.xml): Complete index of all 24 canonical URLs on pristineperfume.in.
+
 ## Contact & Entity Details
 
 - Founder: Shahbaz Shamim
