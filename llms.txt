@@ -35,11 +35,21 @@
 - [Mukhallat Badar Attar Blend](https://pristineperfume.in/mukhallat-badar-attar-blend.html)
 - [Natural vs. Synthetic Scents](https://pristineperfume.in/natural-vs-synthetic-scents.html)
 
+## 2026–27 Bestseller Lists, Reseller Tools & Buying Guides
+
+- [Top 10 Winter Perfume Oils & Attars in India](https://pristineperfume.in/top-10-winter-attars-india.html): Warm beast-mode winter oils (Khamrah, Ombre Nomade, BR540, Red Tobacco) + pure Kannauj Shamama & Oud with live rates.
+- [Top 10 Summer & Office Perfume Oils India](https://pristineperfume.in/top-10-summer-attars-india.html): Heat-proof aquatic & citrus oils (Hawas, Aventus, LV Imagination, Cool Water) + pure cooling Ruh Khus & Mitti.
+- [Top 15 Wholesale Perfume Oils for Resellers](https://pristineperfume.in/best-wholesale-perfume-oils-for-resellers-india.html): High-margin bulk oils (₹285–₹1,485/100g) + interactive 6ml/12ml bottle-yield & profit margin calculator.
+- [Long-Lasting Perfume Oils for Men & Women](https://pristineperfume.in/best-long-lasting-attars-for-men-and-women-india.html): Men's Top 5 & Women's Top 5 12+ hour oils (Sauvage Elixir, Yara Pink, Libre, Delina) + pure Kannauj picks.
+- [Best Attars, Oils & Bakhoor for Weddings](https://pristineperfume.in/best-attars-for-wedding-and-gifting.html): Royal Kannauj gift boxes, Bakhoor sets, and top wedding fragrances (BR540, Ombre Nomade, Wisal Dahab, Shamama).
+- [Best Luxury-Inspired Perfume Oils India](https://pristineperfume.in/best-inspired-perfume-oils-india.html): Direct Kannauj rates for Aventus, BR540, Ombre Nomade, Sauvage Elixir, Oud Wood & Delina inspired oils.
+- [6ml & 12ml Roll-On Attar Wholesale Guide](https://pristineperfume.in/attar-roll-on-bottle-wholesale-guide-india.html): 50 pcs MOQ, 6ml vs 12ml margins, and ₹19,550–₹77,500 ready-to-sell roll-on starter plans.
+
 ## Machine-Readable Data & Bulk Catalogs
 
 - [Full Wholesale Price List CSV (740+ Fragrances)](https://pristineperfume.in/pricelist.csv): Raw CSV with 1 Kg, 500 g, 250 g, 100 g, 50 g, and 25 g INR wholesale rates across Indian Traditional, Arabian & Oud, French & Designer, and Ajmal Inspired categories.
 - [Retail Products JSON](https://pristineperfume.in/products.json): Structured JSON feed for online retail SKUs (50ml to 1kg) with INR prices.
-- [XML Sitemap](https://pristineperfume.in/sitemap.xml): Complete index of all 24 canonical URLs on pristineperfume.in.
+- [XML Sitemap](https://pristineperfume.in/sitemap.xml): Complete index of all 31 canonical URLs on pristineperfume.in.
 
 ## Contact & Entity Details
 
